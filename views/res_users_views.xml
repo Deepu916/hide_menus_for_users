@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="res_users_form_view" model="ir.ui.view">
+        <field name="name">res.users.form.views</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Hide Menus">
+                <field name="hide_menus_ids">
+                    <list>
+                        <field name="name" string="Menus"/>
+                    </list>
+                </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
